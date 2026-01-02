@@ -136,3 +136,6 @@ function cleardata() {
  })
 
  console.log(data)
+
+ //adding this file to thwe git hub 
+ //writing some text to add this file to git
